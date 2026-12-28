@@ -65,7 +65,6 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .p-card div{padding:22px 24px 26px}
 .p-card h3{font-size:1.2rem;font-weight:800;margin:0 0 8px}
 .p-card p{color:var(--body);font-size:.97rem;line-height:1.65;margin:0}
-.p-tag{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:var(--ink);font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px}
 .p-more{color:var(--body);line-height:1.8;margin:32px 0 0}
 .p-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .p-gallery img{display:block;width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
@@ -92,7 +91,7 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .p-chips a{display:block;border:1px solid var(--field);border-radius:8px;padding:12px 18px;background:var(--card);color:var(--navy-deep);font-weight:700;text-decoration:none}.p-chips a:hover{border-color:var(--navy)}
 .p-map{margin-top:40px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}.p-map iframe{display:block;width:100%;height:420px;border:0}
 .p-hero.simple{padding:140px 0 56px}.p-hero.simple h1{font-size:clamp(2rem,3.6vw,3rem);max-width:22ch}.p-hero.simple .lead{margin-bottom:26px}.p-hero.simple .lead:last-child{margin:0}
-.p-shot .p-tag{z-index:1}.p-card h2{font-size:1.2rem;font-weight:800;margin:0 0 8px}
+.p-card h2{font-size:1.2rem;font-weight:800;margin:0 0 8px}
 
 /* Teklif, SSS, iletişim, alt bilgi (style.css bileşenleri) */
 .quote-form,.contact{background:var(--mist);padding:88px 0}
@@ -174,7 +173,6 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .s-copy{position:relative;z-index:1;width:100%;padding-bottom:90px}
 .s-copy :is(h1,h2){color:#fff;font-size:clamp(2.5rem,5.6vw,5rem);font-weight:800;line-height:1.02;letter-spacing:-.045em;max-width:12.5ch;margin:0 0 24px}
 .s-copy p{color:#e3ebf4;font-size:1.18rem;line-height:1.7;max-width:46ch;margin:0 0 34px}
-.s-slide .p-tag{z-index:1;top:20px;left:auto;right:24px}
 .s-nav{position:absolute;left:0;right:0;bottom:0;z-index:2}
 .s-nav .p-wrap{display:flex;align-items:flex-end;gap:14px;padding-bottom:30px}
 .s-tabs{display:flex;flex:1;gap:18px}
@@ -190,6 +188,7 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .p-trust ul{padding:44px 0}.p-trust strong{font-size:clamp(1.55rem,1rem + 2.4vw,3.1rem);letter-spacing:-.04em;line-height:1.1;margin-bottom:6px}
 
 @media(min-width:961px){.header .navbar .nav-menu{align-self:center;align-items:center;margin:0;padding:0;height:auto;flex-wrap:nowrap}.header .nav-item,.header .nav-link{margin:0;white-space:nowrap}}
+@media(min-width:961px) and (max-width:1120px){.header .navbar .nav-cta .btn-whatsapp{display:none}}
 @media(min-width:961px) and (max-width:1440px){.s-nav .p-wrap{padding-right:112px}}
 
 /* Bindirmeli hizmet kartları: 3 geniş + 6 dar = 4 sütunda 3 tam satır */
@@ -204,7 +203,6 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .p-card:is(:nth-child(9n+1),:nth-child(9n+6),:nth-child(9n+7)) :is(h2,h3){font-size:1.8rem}
 .p-card p{color:#dbe5f0}
 .p-card :is(h2,h3)::after{content:"";display:block;width:32px;height:3px;background:var(--amber);margin-top:12px;transition:width .35s}.p-card:hover :is(h2,h3)::after{width:72px}
-.p-card .p-tag{z-index:1}
 
 /* Galeri şeridi */
 .g-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px}.g-head .p-head{margin:0}.g-ok{display:flex;gap:10px}
@@ -230,7 +228,7 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .p-hero{background:var(--deep)}.p-hero h1{color:#fff;font-size:clamp(2.4rem,4.6vw,4.1rem);letter-spacing:-.04em;line-height:1.05}
 .p-hero .lead,.p-hero .p-crumb{color:#dbe5f0}.p-hero .p-crumb a{color:#fff}
 .p-hero .p-btn.line{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}.p-hero .p-btn.line:hover{background:#fff;color:var(--ink)}
-.p-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),transparent 38%)}.p-shot .p-tag{left:auto;right:24px;top:20px}
+.p-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),transparent 38%)}
 .p-hero.simple{padding:170px 0 84px;background:linear-gradient(90deg,var(--deep) 30%,rgba(12,37,65,.45)),var(--deep) url(/assets/foto/acilis.webp) right 45%/auto 190%}
 
 .cta-band{background:linear-gradient(rgba(12,37,65,.86),rgba(12,37,65,.86)),var(--deep) url(/assets/foto/acilis.webp) center/cover;padding:120px 0}
