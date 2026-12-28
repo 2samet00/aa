@@ -15,28 +15,10 @@
     <link rel="icon" type="image/png" href="./assets/logo.png">
     <title>Ankara Kepçe Kiralama | Kiralık Kepçe & İş Makinesi – Bağoğlu</title>
     
-    <!-- Preconnect to external resources for faster loading -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    
-    <!-- Preload critical assets -->
-    <link rel="preload" href="style.css" as="style">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" as="style">
-    
     <!-- Stylesheets with optimized loading -->
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="premium.css?v=7">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    </noscript>
-    
-    <!-- Noscript fallback for Font Awesome -->
-    <noscript>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="stylesheet" href="premium.css?v=8">
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -57,11 +39,6 @@
         "addressRegion": "Ankara",
         "postalCode": "06824",
         "addressCountry": "TR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 39.9334,
-        "longitude": 32.8597
       },
       "openingHoursSpecification": [
         {
@@ -139,7 +116,7 @@
             <div class="nav-brand">
                 <img src="/assets/foto/logo.webp" alt="Kiralık Kepçe Ankara - Bağoğlu Hafriyat Logo" class="logo" width="70" height="70" loading="eager">
                 <div class="brand-text">
-                    <h2>Bağoğlu<br>Hafriyat</h2>
+                    <span class="brand-name">Bağoğlu<br>Hafriyat</span>
                 </div>
             </div>
             <ul class="nav-menu" id="nav-menu">
@@ -151,9 +128,6 @@
                 <li class="nav-item"><a href="/iletisim" class="nav-link">İletişim</a></li>
             </ul>
             <div class="nav-cta">
-                <button class="theme-toggle" id="themeToggle" aria-label="Tema Değiştir">
-                    <i class="fas fa-moon"></i>
-                </button>
                 <a href="tel:+905362624698" class="btn btn-phone">
                     <i class="fas fa-phone"></i> Hemen Ara
                 </a>
@@ -161,54 +135,59 @@
                     <i class="fab fa-whatsapp"></i> WhatsApp
                 </a>
             </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
         </nav>
     </header>
 
     <!-- Hero Section -->
-    <section class="p-hero" id="anasayfa"><div class="p-wrap">
-<div style="padding-bottom:56px">
-<span class="p-eyebrow">Eryaman, Ankara · 2000 yılından beri</span>
+    <section class="p-hero" id="anasayfa"><div class="p-in">
+<div class="p-copy">
 <h1>Ankara Kepçe Kiralama &amp; Kiralık İş Makinesi</h1>
 <p class="lead">Operatörlü beko loder, mini kepçe ve ekskavatör; hafriyat, kanal açma ve nakliye. Keçiören, Yenimahalle, Etimesgut, Sincan ve tüm Ankara’ya hizmet veriyoruz.</p>
 <div class="p-actions"><a class="p-btn gold" href="tel:+905362624698"><i class="fas fa-phone"></i> 0536 262 46 98</a><a class="p-btn line" href="#teklif">Ücretsiz Teklif Al</a></div>
 </div>
-<div class="p-shot"><img src="/assets/foto/kep.webp" alt="Ankara’da beko loder ile kırım ve kazı çalışması" fetchpriority="high"></div>
+<div class="p-shot"><img src="/assets/foto/kep5.webp" srcset="/assets/foto/kep5-640.webp 640w, /assets/foto/kep5.webp 1200w" sizes="(max-width:960px) 100vw, 52vw" alt="Beko loder ve hafriyat kamyonuyla kırım ve yükleme çalışması" fetchpriority="high"></div>
 </div></section>
 <div class="p-trust"><div class="p-wrap"><ul>
 <li><strong>2000’den beri</strong>Ankara’da faaliyet</li><li><strong>Limited Şirket</strong>Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım</li><li><strong>Operatörlü</strong>Makine, operatörüyle gelir</li><li><strong>İki hat</strong>0536 262 46 98 · 0532 173 69 91</li>
 </ul></div></div>
 <section class="p-sec" id="hizmetler"><div class="p-wrap">
-<div class="p-head"><span class="p-eyebrow">Hizmetler</span><h2>Kiralık Kepçe Ankara ve Hafriyat Hizmetleri</h2><p>Kazıdan nakliyeye, zemin hazırlığından yalıtıma tek ekip.</p></div>
+<div class="p-head"><h2>Kiralık Kepçe Ankara ve Hafriyat Hizmetleri</h2><p>Kazıdan nakliyeye, zemin hazırlığından yalıtıma tek ekip.</p></div>
 <div class="p-grid">
-<a class="p-card" href="/beko-loder-kiralama"><img src="/assets/foto/kep1.webp" alt="Beko Loder Kiralama - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Beko Loder Kiralama</h3><p>Operatörlü kazı ve yükleme; günlük, haftalık veya aylık.</p></div></a>
-<a class="p-card" href="/mini-kepce-kiralama"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/mini.webp" alt="Mini Kepçe Kiralama (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Mini Kepçe Kiralama</h3><p>Bahçe ve dar alanlarda 1CX ile kompakt çözüm.</p></div></a>
-<a class="p-card" href="/ekskavotor-kiralama"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/ekskavator.webp" alt="Ekskavatör Kiralama (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Ekskavatör Kiralama</h3><p>Derin temel ve büyük hacimli kazılar.</p></div></a>
-<a class="p-card" href="/hafriyat-kazi"><img src="/assets/foto/kep.webp" alt="Hafriyat, Kazı ve Kırım - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Hafriyat, Kazı ve Kırım</h3><p>Temel kazısı, dolgu, kırım ve moloz toplama.</p></div></a>
-<a class="p-card" href="/kanal-acma-hizmeti"><img src="/assets/foto/kep3.webp" alt="Kanal Açma ve Altyapı - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Kanal Açma ve Altyapı</h3><p>Kanalizasyon, yağmur suyu ve içme suyu hatları.</p></div></a>
-<a class="p-card" href="/kamyon-kiralama"><img src="/assets/foto/kep5.webp" alt="Kamyon ve Nakliye - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Kamyon ve Nakliye</h3><p>Hafriyat toprağı, moloz ve malzeme taşıma.</p></div></a>
-<a class="p-card" href="/kilit-tasi-doseme"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/kilittasi.webp" alt="Kilit Taşı Döşeme (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Kilit Taşı Döşeme</h3><p>Bahçe, otopark ve yürüyüş yolları.</p></div></a>
-<a class="p-card" href="/peyzaj-duzenleme"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/peyzaj.webp" alt="Peyzaj ve Bahçe Tesviyesi (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Peyzaj ve Bahçe Tesviyesi</h3><p>Toprak düzenleme ve peyzaj uygulamaları.</p></div></a>
-<a class="p-card" href="/yalitim-hizmetleri"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/yalitim.webp" alt="Yalıtım Hizmetleri (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Yalıtım Hizmetleri</h3><p>Temel, teras ve dış cephe yalıtımı.</p></div></a>
+<a class="p-card" href="/beko-loder-kiralama"><img src="/assets/foto/kep1-640.webp" alt="Beko Loder Kiralama - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Beko Loder Kiralama</h3><p>Operatörlü kazı ve yükleme; günlük, haftalık veya aylık.</p></div></a>
+<a class="p-card" href="/mini-kepce-kiralama"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/mini-640.webp" alt="Mini Kepçe Kiralama (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Mini Kepçe Kiralama</h3><p>Bahçe ve dar alanlarda 1CX ile kompakt çözüm.</p></div></a>
+<a class="p-card" href="/ekskavotor-kiralama"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/ekskavator-640.webp" alt="Ekskavatör Kiralama (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Ekskavatör Kiralama</h3><p>Derin temel ve büyük hacimli kazılar.</p></div></a>
+<a class="p-card" href="/hafriyat-kazi"><img src="/assets/foto/kep-640.webp" alt="Hafriyat, Kazı ve Kırım - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Hafriyat, Kazı ve Kırım</h3><p>Temel kazısı, dolgu, kırım ve moloz toplama.</p></div></a>
+<a class="p-card" href="/kanal-acma-hizmeti"><img src="/assets/foto/kep3-640.webp" alt="Kanal Açma ve Altyapı - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Kanal Açma ve Altyapı</h3><p>Kanalizasyon, yağmur suyu ve içme suyu hatları.</p></div></a>
+<a class="p-card" href="/kamyon-kiralama"><img src="/assets/foto/kep5-640.webp" alt="Kamyon ve Nakliye - Bağoğlu Hafriyat sahasından" loading="lazy" width="600" height="400"><div><h3>Kamyon ve Nakliye</h3><p>Hafriyat toprağı, moloz ve malzeme taşıma.</p></div></a>
+<a class="p-card" href="/kilit-tasi-doseme"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/kilittasi-640.webp" alt="Kilit Taşı Döşeme (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Kilit Taşı Döşeme</h3><p>Bahçe, otopark ve yürüyüş yolları.</p></div></a>
+<a class="p-card" href="/peyzaj-duzenleme"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/peyzaj-640.webp" alt="Peyzaj ve Bahçe Tesviyesi (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Peyzaj ve Bahçe Tesviyesi</h3><p>Toprak düzenleme ve peyzaj uygulamaları.</p></div></a>
+<a class="p-card" href="/yalitim-hizmetleri"><span class="p-tag">Temsili görsel</span><img src="/assets/ai/yalitim-640.webp" alt="Yalıtım Hizmetleri (temsili görsel)" loading="lazy" width="600" height="400"><div><h3>Yalıtım Hizmetleri</h3><p>Temel, teras ve dış cephe yalıtımı.</p></div></a>
 </div>
-<ul class="p-chips"><li>Yıkım ve moloz taşıma</li><li>Dolgu ve temel kazı</li><li>Arazi tesviyesi</li><li>Drenaj sistemleri</li><li>İnşaat hizmetleri</li></ul>
+<p class="p-more">Yıkım ve moloz taşıma, dolgu ve temel kazı, arazi tesviyesi, drenaj ve inşaat işleri için <a href="/hizmetler">tüm hizmetlere</a> bakın.</p>
 </div></section>
-<section class="p-sec white" id="filomuz"><div class="p-wrap">
-<div class="p-head"><span class="p-eyebrow">İşlerimizden</span><h2>Sahadan gerçek kareler</h2><p>Parkımızda 2 beko loder, 1 adet 1CX mini kepçe, ekskavatör ve kamyon bulunur.</p></div>
+<section class="p-sec mist" id="filomuz"><div class="p-wrap">
+<div class="p-head"><h2>Sahadan gerçek kareler</h2><p>Parkımızda 2 beko loder, 1 adet 1CX mini kepçe, ekskavatör ve kamyon bulunur.</p></div>
 <div class="p-gallery">
-<div class="wide"><img src="/assets/foto/kep5.webp" alt="Kamyon ve iki iş makinesiyle kırım ve yükleme" loading="lazy"></div><div><img src="/assets/foto/kep2.webp" alt="Bina yanında derin kanal kazısı" loading="lazy"></div><div><img src="/assets/foto/kep6.webp" alt="Stadyum zemininde iş makinesi çalışması" loading="lazy"></div>
-<div><img src="/assets/foto/kep3.webp" alt="Rögar ve hat döşemesi için derin kazı" loading="lazy"></div><div><img src="/assets/foto/kep4.webp" alt="Akşam saatinde yol kenarında kazı" loading="lazy"></div><div class="wide"><img src="/assets/foto/kep1.webp" alt="Yeni yapı alanında beko loder" loading="lazy"></div>
+<div class="wide"><img src="/assets/foto/kep5-640.webp" alt="Kamyon ve iki iş makinesiyle kırım ve yükleme" loading="lazy"></div><div><img src="/assets/foto/kep2-640.webp" alt="Bina yanında derin kanal kazısı" loading="lazy"></div><div><img src="/assets/foto/kep6-640.webp" alt="Stadyum zemininde iş makinesi çalışması" loading="lazy"></div>
+<div><img src="/assets/foto/kep3-640.webp" alt="Rögar ve hat döşemesi için derin kazı" loading="lazy"></div><div><img src="/assets/foto/kep4-640.webp" alt="Akşam saatinde yol kenarında kazı" loading="lazy"></div><div class="wide"><img src="/assets/foto/kep1-640.webp" alt="Yeni yapı alanında beko loder" loading="lazy"></div>
 </div></div></section>
-<section class="p-sec ink"><div class="p-wrap">
-<div class="p-head"><span class="p-eyebrow">Nasıl çalışıyoruz</span><h2>Dört adımda iş teslimi</h2></div>
+<section class="p-sec"><div class="p-wrap">
+<div class="p-head"><h2>Dört adımda iş teslimi</h2></div>
 <ol class="p-steps"><li><h3>Arayın veya yazın</h3>İlçeyi, yapılacak işi ve tahmini süreyi paylaşın.</li><li><h3>Keşif</h3>Sahayı veya fotoğrafını görüp uygun makineyi belirleriz.</li><li><h3>Teklif</h3>Süre, mesafe ve iş tipine göre fiyat veririz.</li><li><h3>Uygulama</h3>Makine operatörüyle gelir, iş planlandığı şekilde yapılır.</li></ol>
 </div></section>
-<section class="p-sec white" id="hakkimizda"><div class="p-wrap p-two">
-<div><span class="p-eyebrow">Hakkımızda</span><h2>Ankara’nın Güvenilir Hafriyat Firması</h2><p><strong>Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi</strong> 2000 yılında Ankara’da kurulmuştur.</p><p>Ana hizmet alanımız hafriyattır; inşaat ve yalıtım işleri de yapıyoruz. Özellikle Eryaman ve çevresinde çalışıyoruz.</p><a class="p-btn dark" href="/hakkimizda">Firmayı tanıyın</a></div>
+<section class="p-sec mist" id="fiyat"><div class="p-wrap">
+<div class="p-head"><h2>Kepçe kiralama fiyatını ne belirler?</h2><p>Her iş farklı olduğu için sabit fiyat yazmıyoruz. Aşağıdaki dört bilgiyi paylaşırsanız size net bir teklif veririz.</p></div>
+<div class="p-feats">
+<div><h3>Makine tipi</h3><p>Kazı ve yükleme için <a href="/beko-loder-kiralama">beko loder</a>, dar alan ve bahçe için <a href="/mini-kepce-kiralama">mini kepçe</a>, derin kazı için <a href="/ekskavotor-kiralama">ekskavatör</a> uygundur.</p></div>
+<div><h3>Süre</h3><p>Günlük, haftalık ve aylık kiralama yapıyoruz. İşin kaç gün süreceği fiyatı doğrudan etkiler.</p></div>
+<div><h3>Konum ve ulaşım</h3><p>Makine Eryaman’dan yola çıkar. Sahanın uzaklığı ve girişin genişliği teklifi etkiler.</p></div>
+<div><h3>Zemin ve işin kapsamı</h3><p>Toprak, kaya veya beton zemin, kazı derinliği ve çıkan malzemenin <a href="/kamyon-kiralama">kamyonla taşınması</a> süreyi değiştirir.</p></div>
+</div>
+<p class="p-more">Makineleri karşılaştırmak için <a href="/kiralik-kepce-ankara">kiralık kepçe çeşitleri</a> sayfasına bakın.</p>
+</div></section>
+<section class="p-sec" id="hakkimizda"><div class="p-wrap p-two">
+<div><h2>Ankara’nın Güvenilir Hafriyat Firması</h2><p><strong>Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi</strong> 2000 yılında Ankara’da kurulmuştur.</p><p>Ana hizmet alanımız hafriyattır; inşaat ve yalıtım işleri de yapıyoruz. Özellikle Eryaman ve çevresinde çalışıyoruz.</p><a class="p-btn line" href="/hakkimizda">Firmayı tanıyın</a></div>
 <div><h3>Mini kepçe kiralama Ankara</h3><p>Dar alanlarda, bahçelerde ve küçük projelerde 1CX mini kepçemizi operatörüyle kiralıyoruz.</p><h3>Kanal açma Ankara</h3><p>Kanalizasyon, yağmur suyu ve altyapı kanal kazıları yapıyoruz.</p><h3>Hafriyat ve kazı yükleme</h3><p>Temel kazı, dolgu, moloz taşıma ve zemin düzenleme işlerinizi planlıyoruz.</p></div>
 </div></section>
 
@@ -334,7 +313,7 @@
             <div class="faq-container">
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Günlük kepçe kiralama ücreti ne kadardır?</h4>
+                        <h3>Günlük kepçe kiralama ücreti ne kadardır?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -344,7 +323,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Kiralama fiyatına operatör dahil midir?</h4>
+                        <h3>Kiralama fiyatına operatör dahil midir?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -354,7 +333,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Yakıt masrafı kiralama bedeline dahil mi?</h4>
+                        <h3>Yakıt masrafı kiralama bedeline dahil mi?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -364,7 +343,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Hangi bölgelerde hizmet veriyorsunuz?</h4>
+                        <h3>Hangi bölgelerde hizmet veriyorsunuz?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -374,7 +353,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>En hızlı ne zaman gelebilirsiniz?</h4>
+                        <h3>En hızlı ne zaman gelebilirsiniz?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -384,7 +363,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Hafta sonu ve resmi tatillerde çalışıyor musunuz?</h4>
+                        <h3>Hafta sonu ve resmi tatillerde çalışıyor musunuz?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -394,7 +373,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Minimum kiralama süresi var mı?</h4>
+                        <h3>Minimum kiralama süresi var mı?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -404,7 +383,7 @@
 
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>İş makinelerinizin bakımı düzenli yapılıyor mu?</h4>
+                        <h3>İş makinelerinizin bakımı düzenli yapılıyor mu?</h3>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="faq-answer">
@@ -497,16 +476,10 @@
                         <h3>Bağoğlu Hafriyat</h3>
                     </div>
                     <p class="footer-desc">2000 yılından beri Ankara'da güvenilir hafriyat, iş makinesi kiralama ve inşaat hizmetleri sunuyoruz.</p>
-                    <div class="social-links">
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Hizmetlerimiz</h4>
+                    <h3 class="footer-title">Hizmetlerimiz</h3>
                     <ul>
                         <li><a href="/beko-loder-kiralama">Beko Loder Kiralama</a></li>
                         <li><a href="/kiralik-kepce-ankara">Kiralık Kepçe</a></li>
@@ -519,7 +492,7 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Kurumsal</h4>
+                    <h3 class="footer-title">Kurumsal</h3>
                     <ul>
                         <li><a href="/hakkimizda">Hakkımızda</a></li>
                         <li><a href="/#filomuz">Filomuz</a></li>
@@ -529,7 +502,7 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>İletişim Bilgileri</h4>
+                    <h3 class="footer-title">İletişim Bilgileri</h3>
                     <ul class="contact-info-list">
                         <li>
                             <i class="fas fa-phone"></i>
@@ -556,7 +529,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2025 Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi. Tüm hakları saklıdır.</p>
+                <p>&copy; 2026 Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi. Tüm hakları saklıdır.</p>
                 <div class="footer-links">
                     <a href="/gizlilik-politikasi">Gizlilik Politikası</a>
                     <span>|</span>
