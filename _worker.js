@@ -1,40 +1,15 @@
+const CANONICAL = 'ankarakepcekiralik.com';
+const OLD_HOSTS = [`www.${CANONICAL}`, 'ankarakanalkiralikkepce.com', 'www.ankarakanalkiralikkepce.com'];
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    let pathname = url.pathname;
-    
-    // Ana sayfa
-    if (pathname === '/') {
-      return env.ASSETS.fetch(new URL('/index.html', url.origin));
+    if (OLD_HOSTS.includes(url.hostname)) {
+      url.hostname = CANONICAL;
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
     }
-    
-    // Eğer path .html ile bitmiyorsa, .html ekle
-    if (!pathname.includes('.') && pathname !== '/') {
-      // Trailing slash varsa kaldır
-      if (pathname.endsWith('/')) {
-        pathname = pathname.slice(0, -1);
-      }
-      
-      // .html uzantısı ekle
-      const htmlPath = pathname + '.html';
-      const htmlUrl = new URL(htmlPath, url.origin);
-      
-      // HTML dosyasını dene
-      const response = await env.ASSETS.fetch(htmlUrl);
-      if (response.status === 200) {
-        return response;
-      }
-    }
-    
-    // Varsayılan olarak assets'ten serve et
+    // Assets katmanı /sayfa -> sayfa.html eşlemesini kendisi yapar
     return env.ASSETS.fetch(request);
   }
 };
-
-
-
-
-
-
-
-

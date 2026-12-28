@@ -4,7 +4,7 @@ User-agent: *
 Allow: /
 
 # Sitemap konumu
-Sitemap: https://ankarakanalkiralikkepce.com/sitemap.xml
+Sitemap: https://ankarakepcekiralik.com/sitemap.xml
 
 
 
