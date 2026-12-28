@@ -10,6 +10,11 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     // Assets katmanı /sayfa -> sayfa.html eşlemesini kendisi yapar
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    if (res.status !== 404) return res;
+    // _headers 404'lere de 1 yıllık önbellek veriyor; yayın anındaki geçici 404 tarayıcıda kalmasın
+    const notFound = new Response(res.body, res);
+    notFound.headers.set('Cache-Control', 'no-store');
+    return notFound;
   }
 };
