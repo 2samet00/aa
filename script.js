@@ -14,7 +14,59 @@ document.addEventListener('DOMContentLoaded', function() {
     initScrollAnimations();
     initThemeToggle();
     initActiveNavLink();
+    initKaydir();
 });
+
+// ===== Kaydırmalı alanlar (açılış slaytı ve galeri) =====
+function initKaydir() {
+    const azHareket = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelectorAll('.kaydir').forEach(kok => {
+        const serit = kok.querySelector('.s-track');
+        const ogeler = [...serit.children];
+        const sekmeler = [...kok.querySelectorAll('.s-tabs button')];
+        const dur = kok.querySelector('.s-dur');
+        const konum = o => o.offsetLeft - ogeler[0].offsetLeft;
+        let sira = 0, sayac = null, oynat = !!dur && !azHareket;
+
+        const git = n => serit.scrollTo({ left: konum(ogeler[n]), behavior: azHareket ? 'auto' : 'smooth' });
+        const ilerle = y => {
+            const son = serit.scrollLeft >= serit.scrollWidth - serit.clientWidth - 4;
+            git(y > 0 && son ? 0 : (sira + y + ogeler.length) % ogeler.length);
+        };
+        const kur = () => {
+            clearTimeout(sayac);
+            kok.classList.toggle('play', oynat);
+            if (dur) {
+                dur.setAttribute('aria-label', oynat ? 'Slaytı durdur' : 'Slaytı oynat');
+                dur.firstElementChild.className = oynat ? 'fas fa-pause' : 'fas fa-play';
+            }
+            if (oynat) sayac = setTimeout(() => document.hidden ? kur() : ilerle(1), 6500);
+        };
+        const isaretle = () => {
+            const n = ogeler.reduce((en, o, i) => Math.abs(konum(o) - serit.scrollLeft) < Math.abs(konum(ogeler[en]) - serit.scrollLeft) ? i : en, 0);
+            if (n === sira) return;
+            sira = n;
+            goster();
+            kur();
+        };
+        const goster = () => {
+            ogeler.forEach((o, i) => o.classList.toggle('on', i === sira));
+            sekmeler.forEach((b, i) => b.setAttribute('aria-current', i === sira));
+        };
+        const durdur = () => { if (oynat) { oynat = false; kur(); } };
+
+        serit.addEventListener('scroll', isaretle, { passive: true });
+        kok.querySelectorAll('[data-yon]').forEach(b => b.addEventListener('click', () => { durdur(); ilerle(+b.dataset.yon); }));
+        sekmeler.forEach((b, i) => b.addEventListener('click', () => { durdur(); git(i); }));
+        if (dur) {
+            dur.addEventListener('click', () => { oynat = !oynat; kur(); });
+            serit.addEventListener('focusin', durdur);
+            serit.addEventListener('pointerdown', durdur);
+        }
+        goster();
+        kur();
+    });
+}
 
 // ===== Header Scroll Effect =====
 function initHeader() {
