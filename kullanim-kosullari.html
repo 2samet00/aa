@@ -12,18 +12,20 @@
     <meta property="og:url" content="https://ankarakepcekiralik.com/kullanim-kosullari">
     <title>Kullanım Koşulları - Bağoğlu Hafriyat</title>
     <link rel="canonical" href="https://ankarakepcekiralik.com/kullanim-kosullari">
-    
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/assets/logo/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/logo/logo-192.png">
+    <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="premium.css?v=10">
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
     <header class="header" id="header">
-        <nav class="navbar container">
-            <div class="nav-brand">
-                <img src="./assets/logo.png" alt="Bağoğlu Hafriyat Logo" class="logo" width="70" height="70">
-                <div class="brand-text"><h2>Bağoğlu<br>Hafriyat</h2></div>
-            </div>
+        <nav class="navbar container" aria-label="Ana menü">
+            <a class="nav-brand" href="/">
+                <img src="/assets/logo/logo.svg" alt="Bağoğlu Hafriyat" class="logo" width="52" height="52">
+                <span class="brand-name">Bağoğlu<br>Hafriyat</span>
+            </a>
             <ul class="nav-menu" id="nav-menu">
                 <li class="nav-item"><a href="/" class="nav-link">Ana Sayfa</a></li>
                 <li class="nav-item"><a href="/hizmetler" class="nav-link">Hizmetler</a></li>
@@ -33,193 +35,50 @@
                 <li class="nav-item"><a href="/iletisim" class="nav-link">İletişim</a></li>
             </ul>
             <div class="nav-cta">
-                <button class="theme-toggle" id="themeToggle" aria-label="Tema Değiştir"><i class="fas fa-moon"></i></button>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Açık veya koyu tema"><i class="fas fa-moon"></i></button>
                 <a href="tel:+905362624698" class="btn btn-phone"><i class="fas fa-phone"></i> Hemen Ara</a>
-                <a href="https://wa.me/905321736991" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://wa.me/905321736991" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
             </div>
-            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
         </nav>
     </header>
 
-    <section style="background: var(--bg-light); padding: 1.5rem 0; margin-top: 80px;">
-        <div class="container">
-            <nav style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem;">
-                <a href="/" style="color: var(--text-gray);"><i class="fas fa-home"></i> Ana Sayfa</a>
-                <i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--text-gray);"></i>
-                <span style="color: var(--primary-color); font-weight: 600;">Kullanım Koşulları</span>
-            </nav>
-        </div>
-    </section>
-
-    <section style="background: linear-gradient(135deg, var(--secondary-color), var(--secondary-light)); padding: 4rem 0; color: var(--white);">
-        <div class="container">
-            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-                <h1 style="font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1rem; color: var(--white);">Kullanım Koşulları</h1>
-                <p style="font-size: 1.1rem; color: rgba(255,255,255,0.9);">Son Güncellenme: 27 Kasım 2025</p>
-            </div>
-        </div>
-    </section>
-
-    <section style="padding: 4rem 0;">
-        <div class="container">
-            <div style="max-width: 900px; margin: 0 auto;">
-                <div style="background: var(--white); padding: 3rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
-                    
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">1. Genel Hükümler</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Bu web sitesi Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi'ne aittir ve tarafından işletilmektedir. Web sitemizi kullanarak, aşağıdaki kullanım koşullarını kabul etmiş sayılırsınız. Bu koşulları kabul etmiyorsanız, lütfen web sitemizi kullanmayınız.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">2. Hizmet Kapsamı</h2>
-                    <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--text-dark);">Web sitemiz aracılığıyla sunulan hizmetler:</p>
-                    <ul style="margin-bottom: 2rem; padding-left: 2rem; line-height: 2;">
-                        <li>Beko loder kiralama hizmetleri</li>
-                        <li>Mini kepçe (1CX) kiralama hizmetleri</li>
-                        <li>Ekskavatör kiralama hizmetleri</li>
-                        <li>Kamyon kiralama hizmetleri</li>
-                        <li>Hafriyat ve toprak işleri</li>
-                        <li>İnşaat ve yalıtım hizmetleri</li>
-                        <li>Teklif alma ve bilgi edinme</li>
-                    </ul>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">3. Kullanıcı Sorumlulukları</h2>
-                    <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--text-dark);">Web sitemizi kullanırken:</p>
-                    <ul style="margin-bottom: 2rem; padding-left: 2rem; line-height: 2;">
-                        <li>Doğru ve güncel bilgiler sağlamanız gerekmektedir</li>
-                        <li>Yanlış, yanıltıcı veya eksik bilgi vermekten kaçınmalısınız</li>
-                        <li>Başkalarının haklarını ihlal edici davranışlarda bulunmamalısınız</li>
-                        <li>Web sitesinin güvenliğini tehlikeye atacak eylemlerden kaçınmalısınız</li>
-                        <li>Yasalara ve düzenlemelere uygun hareket etmelisiniz</li>
-                    </ul>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">4. Fikri Mülkiyet Hakları</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Web sitesindeki tüm içerik, tasarım, logo, metin, görsel, yazılım ve diğer materyaller Bağoğlu Hafriyat'ın mülkiyetindedir ve telif hakları ile korunmaktadır. İçeriğin izinsiz kopyalanması, çoğaltılması, dağıtılması veya kullanılması yasaktır.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">5. Hizmet Şartları ve Fiyatlandırma</h2>
-                    <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--text-dark);">Hizmetlerimizle ilgili:</p>
-                    <ul style="margin-bottom: 2rem; padding-left: 2rem; line-height: 2;">
-                        <li>Fiyatlar proje bazlı değişkenlik gösterebilir</li>
-                        <li>Teklif verilmesi bağlayıcı değildir, nihai fiyat sözleşme ile belirlenir</li>
-                        <li>Minimum kiralama süreleri hizmet türüne göre farklılık gösterebilir</li>
-                        <li>İş makinelerinin durumu ve müsaitlik durumu değişkenlik gösterebilir</li>
-                        <li>Yakıt, operatör ve diğer masraflar ayrıca belirtilir</li>
-                        <li>Özel koşullar ve iskontoların geçerlilik süresi sınırlıdır</li>
-                    </ul>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">6. Sorumluluk Sınırlamaları</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Web sitemizde yer alan bilgilerin doğruluğunu sağlamak için çaba göstermekteyiz, ancak bilgilerin eksiksiz, doğru ve güncel olduğunu garanti etmemekteyiz. Bağoğlu Hafriyat, web sitesinin kesintisiz veya hatasız çalışacağını garanti etmez. Web sitesinin kullanımından kaynaklanan doğrudan veya dolaylı zararlardan sorumlu tutulamaz.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">7. Güvenlik ve Siber Güvenlik</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Kullanıcılar, web sitesine zarar verici yazılımlar, virüsler veya kötü niyetli kodlar göndermemeyi taahhüt eder. Web sitesinin güvenliğini tehlikeye atacak herhangi bir girişimde bulunmak yasaktır ve yasal işlem başlatılabilir.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">8. Bağlantılar</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Web sitemiz üçüncü taraf web sitelerine bağlantılar içerebilir. Bu bağlantılar yalnızca kullanıcı kolaylığı için sağlanmaktadır. Bağoğlu Hafriyat, üçüncü taraf web sitelerinin içeriğinden veya gizlilik uygulamalarından sorumlu değildir.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">9. İptal ve İade Politikası</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Hizmet iptalleri ve iade koşulları, yapılan sözleşmeye göre belirlenir. İptal bildirimleri en az 24 saat öncesinden yapılmalıdır. Geç iptal durumlarında ceza uygulanabilir. Hava koşulları veya mücbir sebepler durumunda esnek yaklaşım gösterilir.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">10. Gizlilik</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Kişisel verilerinizin işlenmesi ve korunması hakkında detaylı bilgi için lütfen <a href="/gizlilik-politikasi" style="color: var(--primary-color);">Gizlilik Politikamızı</a> inceleyiniz.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">11. Değişiklikler</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Bağoğlu Hafriyat, bu Kullanım Koşullarını önceden bildirimde bulunmaksızın değiştirme hakkını saklı tutar. Değişiklikler bu sayfada yayınlandığı anda yürürlüğe girer. Web sitemizi kullanmaya devam ederek, güncellenmiş koşulları kabul etmiş sayılırsınız.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">12. Uygulanacak Hukuk ve Yetki</h2>
-                    <p style="margin-bottom: 2rem; line-height: 1.8; color: var(--text-dark);">
-                        Bu Kullanım Koşulları Türkiye Cumhuriyeti kanunlarına tabidir. Bu koşullardan kaynaklanan uyuşmazlıkların çözümünde Ankara Mahkemeleri ve İcra Daireleri yetkilidir.
-                    </p>
-
-                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.8rem;">13. İletişim</h2>
-                    <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--text-dark);">
-                        Kullanım Koşulları hakkında sorularınız için bizimle iletişime geçebilirsiniz:
-                    </p>
-                    <div style="background: var(--bg-light); padding: 1.5rem; border-radius: var(--radius-md); margin-bottom: 2rem;">
-                        <p style="margin: 0.5rem 0;"><strong>Firma:</strong> Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım San. Tic. Ltd. Şti.</p>
-                        <p style="margin: 0.5rem 0;"><strong>Adres:</strong> Eryaman, Ankara</p>
-                        <p style="margin: 0.5rem 0;"><strong>Telefon:</strong> <a href="tel:+905362624698">+90 536 262 46 98</a></p>
-                        <p style="margin: 0.5rem 0;"><strong>E-posta:</strong> <a href="mailto:sametbagoglu91@gmail.com">sametbagoglu91@gmail.com</a></p>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
+    <main>
+<section class="p-hero simple"><div class="p-wrap"><nav class="p-crumb" aria-label="Sayfa yolu"><a href="/">Ana Sayfa</a> / Kullanım Koşulları</nav><h1>Kullanım Koşulları</h1><p class="lead">Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi</p></div></section>
+<section class="p-sec"><div class="p-wrap"><div class="p-prose">   <h2>1. Genel Hükümler</h2> <p> Bu web sitesi Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi'ne aittir ve tarafından işletilmektedir. Web sitemizi kullanarak, aşağıdaki kullanım koşullarını kabul etmiş sayılırsınız. Bu koşulları kabul etmiyorsanız, lütfen web sitemizi kullanmayınız. </p> <h2>2. Hizmet Kapsamı</h2> <p>Web sitemiz aracılığıyla sunulan hizmetler:</p> <ul> <li>Beko loder kiralama hizmetleri</li> <li>Mini kepçe (1CX) kiralama hizmetleri</li> <li>Ekskavatör kiralama hizmetleri</li> <li>Kamyon kiralama hizmetleri</li> <li>Hafriyat ve toprak işleri</li> <li>İnşaat ve yalıtım hizmetleri</li> <li>Teklif alma ve bilgi edinme</li> </ul> <h2>3. Kullanıcı Sorumlulukları</h2> <p>Web sitemizi kullanırken:</p> <ul> <li>Doğru ve güncel bilgiler sağlamanız gerekmektedir</li> <li>Yanlış, yanıltıcı veya eksik bilgi vermekten kaçınmalısınız</li> <li>Başkalarının haklarını ihlal edici davranışlarda bulunmamalısınız</li> <li>Web sitesinin güvenliğini tehlikeye atacak eylemlerden kaçınmalısınız</li> <li>Yasalara ve düzenlemelere uygun hareket etmelisiniz</li> </ul> <h2>4. Fikri Mülkiyet Hakları</h2> <p> Web sitesindeki tüm içerik, tasarım, logo, metin, görsel, yazılım ve diğer materyaller Bağoğlu Hafriyat'ın mülkiyetindedir ve telif hakları ile korunmaktadır. İçeriğin izinsiz kopyalanması, çoğaltılması, dağıtılması veya kullanılması yasaktır. </p> <h2>5. Hizmet Şartları ve Fiyatlandırma</h2> <p>Hizmetlerimizle ilgili:</p> <ul> <li>Fiyatlar proje bazlı değişkenlik gösterebilir</li> <li>Teklif verilmesi bağlayıcı değildir, nihai fiyat sözleşme ile belirlenir</li> <li>Minimum kiralama süreleri hizmet türüne göre farklılık gösterebilir</li> <li>İş makinelerinin durumu ve müsaitlik durumu değişkenlik gösterebilir</li> <li>Yakıt, operatör ve diğer masraflar ayrıca belirtilir</li> <li>Özel koşullar ve iskontoların geçerlilik süresi sınırlıdır</li> </ul> <h2>6. Sorumluluk Sınırlamaları</h2> <p> Web sitemizde yer alan bilgilerin doğruluğunu sağlamak için çaba göstermekteyiz, ancak bilgilerin eksiksiz, doğru ve güncel olduğunu garanti etmemekteyiz. Bağoğlu Hafriyat, web sitesinin kesintisiz veya hatasız çalışacağını garanti etmez. Web sitesinin kullanımından kaynaklanan doğrudan veya dolaylı zararlardan sorumlu tutulamaz. </p> <h2>7. Güvenlik ve Siber Güvenlik</h2> <p> Kullanıcılar, web sitesine zarar verici yazılımlar, virüsler veya kötü niyetli kodlar göndermemeyi taahhüt eder. Web sitesinin güvenliğini tehlikeye atacak herhangi bir girişimde bulunmak yasaktır ve yasal işlem başlatılabilir. </p> <h2>8. Bağlantılar</h2> <p> Web sitemiz üçüncü taraf web sitelerine bağlantılar içerebilir. Bu bağlantılar yalnızca kullanıcı kolaylığı için sağlanmaktadır. Bağoğlu Hafriyat, üçüncü taraf web sitelerinin içeriğinden veya gizlilik uygulamalarından sorumlu değildir. </p> <h2>9. İptal ve İade Politikası</h2> <p> Hizmet iptalleri ve iade koşulları, yapılan sözleşmeye göre belirlenir. İptal bildirimleri en az 24 saat öncesinden yapılmalıdır. Geç iptal durumlarında ceza uygulanabilir. Hava koşulları veya mücbir sebepler durumunda esnek yaklaşım gösterilir. </p> <h2>10. Gizlilik</h2> <p> Kişisel verilerinizin işlenmesi ve korunması hakkında detaylı bilgi için lütfen <a href="/gizlilik-politikasi">Gizlilik Politikamızı</a> inceleyiniz. </p> <h2>11. Değişiklikler</h2> <p> Bağoğlu Hafriyat, bu Kullanım Koşullarını önceden bildirimde bulunmaksızın değiştirme hakkını saklı tutar. Değişiklikler bu sayfada yayınlandığı anda yürürlüğe girer. Web sitemizi kullanmaya devam ederek, güncellenmiş koşulları kabul etmiş sayılırsınız. </p> <h2>12. Uygulanacak Hukuk ve Yetki</h2> <p> Bu Kullanım Koşulları Türkiye Cumhuriyeti kanunlarına tabidir. Bu koşullardan kaynaklanan uyuşmazlıkların çözümünde Ankara Mahkemeleri ve İcra Daireleri yetkilidir. </p> <h2>13. İletişim</h2> <p> Kullanım Koşulları hakkında sorularınız için bizimle iletişime geçebilirsiniz: </p>  <p><strong>Firma:</strong> Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım San. Tic. Ltd. Şti.</p> <p><strong>Adres:</strong> Eryaman, Ankara</p> <p><strong>Telefon:</strong> <a href="tel:+905362624698">+90 536 262 46 98</a></p> <p><strong>E-posta:</strong> <a href="mailto:sametbagoglu91@gmail.com">sametbagoglu91@gmail.com</a></p>    </div></div></section>
+    </main>
 
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-col">
-                    <div class="footer-brand">
-                        <img src="./assets/logo.png" alt="Bağoğlu Hafriyat" class="footer-logo" loading="lazy" width="50" height="50">
-                        <h3>Bağoğlu Hafriyat</h3>
-                    </div>
-                    <p class="footer-desc">2000 yılından beri Ankara'da güvenilir hafriyat ve iş makinesi kiralama hizmetleri.</p>
+                    <div class="footer-brand"><img src="/assets/logo/logo.svg" alt="Bağoğlu Hafriyat" class="footer-logo" width="50" height="50" loading="lazy"><span class="brand-name">Bağoğlu Hafriyat</span></div>
+                    <p class="footer-desc">2000 yılından beri Ankara'da hafriyat, iş makinesi kiralama ve inşaat hizmetleri.</p>
+                    <a class="p-ig" href="https://www.instagram.com/bagoglu.hafriyat/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> bagoglu.hafriyat</a>
                 </div>
-                <div class="footer-col">
-                    <h4>Hizmetlerimiz</h4>
-                    <ul>
-                        <li><a href="/beko-loder-kiralama">Beko Loder</a></li>
-                        <li><a href="/kiralik-kepce-ankara">Kiralık Kepçe</a></li>
-                        <li><a href="/kanal-acma-hizmeti">Kanal Açma</a></li>
-                        <li><a href="/mini-kepce-kiralama">Mini Kepçe</a></li>
-                        <li><a href="/ekskavotor-kiralama">Ekskavatör</a></li>
-                        <li><a href="/kamyon-kiralama">Kamyon ve Nakliye</a></li>
-                        <li><a href="/hafriyat-kazi">Hafriyat</a></li><li><a href="/peyzaj-duzenleme">Peyzaj</a></li>
-                        <li><a href="/kilit-tasi-doseme">Kilit Taşı</a></li>
-                        <li><a href="/yalitim-hizmetleri">Yalıtım</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Kurumsal</h4>
-                    <ul>
-                        <li><a href="/hakkimizda">Hakkımızda</a></li>
-                        <li><a href="/iletisim">İletişim</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>İletişim</h4>
+                <div class="footer-col"><h2 class="footer-title">Hizmetlerimiz</h2><ul><li><a href="/beko-loder-kiralama">Beko Loder Kiralama</a></li><li><a href="/mini-kepce-kiralama">Mini Kepçe Kiralama</a></li><li><a href="/ekskavotor-kiralama">Ekskavatör Kiralama</a></li><li><a href="/kiralik-kepce-ankara">Kiralık Kepçe Çeşitleri</a></li><li><a href="/hafriyat-kazi">Hafriyat ve Kazı</a></li><li><a href="/kanal-acma-hizmeti">Kanal Açma</a></li><li><a href="/kamyon-kiralama">Kamyon ve Nakliye</a></li><li><a href="/kilit-tasi-doseme">Kilit Taşı Döşeme</a></li><li><a href="/peyzaj-duzenleme">Peyzaj Düzenleme</a></li><li><a href="/yalitim-hizmetleri">Yalıtım</a></li><li><a href="/hizmetler">Tüm Hizmetler</a></li></ul></div>
+                <div class="footer-col"><h2 class="footer-title">Hizmet Bölgeleri</h2><ul><li><a href="/eryaman-kiralik-kepce">Eryaman Kiralık Kepçe</a></li><li><a href="/etimesgut-kiralik-kepce">Etimesgut Kiralık Kepçe</a></li><li><a href="/sincan-kiralik-kepce">Sincan Kiralık Kepçe</a></li><li><a href="/yenimahalle-kiralik-kepce">Yenimahalle Kiralık Kepçe</a></li></ul></div>
+                <div class="footer-col"><h2 class="footer-title">Kurumsal</h2><ul><li><a href="/hakkimizda">Hakkımızda</a></li><li><a href="/#filomuz">Filomuz</a></li><li><a href="/#sss">Sık Sorulan Sorular</a></li><li><a href="/iletisim">İletişim</a></li></ul></div>
+                <div class="footer-col"><h2 class="footer-title">İletişim</h2>
                     <ul class="contact-info-list">
                         <li><i class="fas fa-phone"></i><a href="tel:+905362624698">0536 262 46 98</a></li>
                         <li><i class="fas fa-phone"></i><a href="tel:+905321736991">0532 173 69 91</a></li>
                         <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/905321736991">WhatsApp</a></li>
+                        <li><i class="fas fa-envelope"></i><a href="mailto:sametbagoglu91@gmail.com">E-posta gönderin</a></li>
                         <li><i class="fas fa-map-marker-alt"></i><span>Eryaman, Ankara</span></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Bağoğlu Hafriyat. Tüm hakları saklıdır.</p>
-                <div class="footer-links">
-                    <a href="/gizlilik-politikasi">Gizlilik Politikası</a>
-                    <span>|</span>
-                    <a href="/kullanim-kosullari">Kullanım Koşulları</a>
-                    <span>|</span>
-                    <a href="/kvkk">KVKK</a>
-                </div>
+                <p>&copy; 2026 Bağoğlu Hafriyat Nakliyat İnşaat Yalıtım Sanayi Ticaret Limited Şirketi</p>
+                <div class="footer-links"><a href="/gizlilik-politikasi">Gizlilik Politikası</a><span>|</span><a href="/kullanim-kosullari">Kullanım Koşulları</a><span>|</span><a href="/kvkk">KVKK</a></div>
             </div>
         </div>
     </footer>
 
-    <a href="https://wa.me/905321736991" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
-    <button class="scroll-to-top" id="scrollToTop"><i class="fas fa-arrow-up"></i></button>
+    <a href="https://wa.me/905321736991" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp ile iletişime geç"><i class="fab fa-whatsapp"></i></a>
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Yukarı Çık"><i class="fas fa-arrow-up"></i></button>
+    <nav class="p-bar" aria-label="Hızlı iletişim"><a href="tel:+905362624698"><i class="fas fa-phone"></i> Hemen Ara</a><a href="https://wa.me/905321736991"><i class="fab fa-whatsapp"></i> WhatsApp</a></nav>
     <script src="script.js?v=2" defer></script>
 </body>
 </html>
-
-
-
-
-
