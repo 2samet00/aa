@@ -139,7 +139,7 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
  .p-trust li:nth-child(3){border-left:0;padding-left:0}
  .nav-menu{background:var(--surface)}
  .header .navbar .nav-cta a.btn{display:none!important}
- .navbar{justify-content:flex-start}.header .navbar .nav-cta{margin:0 8px 0 auto;flex:none;width:auto}.header .theme-toggle{margin:0}
+ .navbar{justify-content:flex-start}.header .navbar .nav-cta{margin:0 8px 0 auto;flex:none;width:auto}.header .theme-toggle{margin:0}.header .hamburger{margin-left:0}
  .quote-wrapper{grid-template-columns:minmax(0,1fr)}
  .p-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:999}
  .p-bar a{display:flex;justify-content:center;gap:8px;align-items:center;padding:16px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--amber)}
