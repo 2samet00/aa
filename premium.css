@@ -189,6 +189,9 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 
 .p-trust ul{padding:44px 0}.p-trust strong{font-size:clamp(1.55rem,1rem + 2.4vw,3.1rem);letter-spacing:-.04em;line-height:1.1;margin-bottom:6px}
 
+@media(min-width:961px){.nav-menu{align-self:center;align-items:center;margin:0;padding:0}}
+@media(min-width:961px) and (max-width:1440px){.s-nav .p-wrap{padding-right:112px}}
+
 /* Bindirmeli hizmet kartları: 3 geniş + 6 dar = 4 sütunda 3 tam satır */
 .p-grid{grid-template-columns:repeat(4,1fr);gap:18px}
 .p-card{border:0;border-radius:18px;height:380px;justify-content:flex-end;background:var(--deep);color:#fff}
