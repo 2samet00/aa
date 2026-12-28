@@ -512,3 +512,46 @@ if ('serviceWorker' in navigator) {
     // });
 }
 
+
+// ===== Google Analytics (yalnızca onaydan sonra yüklenir) =====
+(function () {
+    const GA_ID = 'G-3EXCPWQQHB';
+    const KEY = 'cerez-onayi';
+
+    function loadGA() {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', GA_ID);
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+    }
+
+    document.addEventListener('click', function (e) {
+        const a = e.target.closest('a[href^="tel:"], a[href*="wa.me"]');
+        if (!a || !window.gtag) return;
+        gtag('event', a.href.startsWith('tel:') ? 'telefon_tiklama' : 'whatsapp_tiklama', { link_url: a.href });
+    });
+
+    let choice = null;
+    try { choice = localStorage.getItem(KEY); } catch (e) {}
+    if (choice === 'evet') return loadGA();
+    if (choice === 'hayir') return;
+
+    const bar = document.createElement('div');
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Çerez onayı');
+    bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:10000;background:#1a1a1a;color:#fff;padding:14px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:center;font-size:14px';
+    bar.innerHTML = '<span>Ziyaret istatistikleri için Google Analytics çerezleri kullanmak istiyoruz. <a href="/gizlilik-politikasi" style="color:#f5a623">Gizlilik Politikası</a></span>' +
+        '<button data-c="evet" class="btn btn-primary">Kabul et</button><button data-c="hayir" class="btn btn-primary">Reddet</button>';
+    bar.addEventListener('click', function (e) {
+        const c = e.target.dataset.c;
+        if (!c) return;
+        try { localStorage.setItem(KEY, c); } catch (err) {}
+        bar.remove();
+        if (c === 'evet') loadGA();
+    });
+    document.body.appendChild(bar);
+})();
