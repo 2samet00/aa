@@ -1,8 +1,8 @@
 /* Aydınlık kurumsal katman: style.css üzerine biner */
-@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
-@font-face{font-family:ikon;src:url(/assets/fonts/ikon-solid.woff2) format("woff2");font-weight:900;font-display:block}
-@font-face{font-family:ikonb;src:url(/assets/fonts/ikon-brands.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-latin.woff2?v=2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-latin-ext.woff2?v=2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:ikon;src:url(/assets/fonts/ikon-solid.woff2?v=2) format("woff2");font-weight:900;font-display:block}
+@font-face{font-family:ikonb;src:url(/assets/fonts/ikon-brands.woff2?v=2) format("woff2");font-weight:400;font-display:block}
 .fas,.fab{display:inline-block;font:900 1em/1 ikon;-webkit-font-smoothing:antialiased}
 .fab{font:400 1em/1 ikonb}
 :root{
@@ -229,9 +229,9 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 .p-hero .lead,.p-hero .p-crumb{color:#dbe5f0}.p-hero .p-crumb a{color:#fff}
 .p-hero .p-btn.line{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}.p-hero .p-btn.line:hover{background:#fff;color:var(--ink)}
 .p-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),transparent 38%)}
-.p-hero.simple{padding:170px 0 84px;background:linear-gradient(90deg,var(--deep) 30%,rgba(12,37,65,.45)),var(--deep) url(/assets/foto/acilis.webp) right 45%/auto 190%}
+.p-hero.simple{padding:170px 0 84px;background:linear-gradient(90deg,var(--deep) 30%,rgba(12,37,65,.45)),var(--deep) url(/assets/foto/acilis.webp?v=2) right 45%/auto 190%}
 
-.cta-band{background:linear-gradient(rgba(12,37,65,.86),rgba(12,37,65,.86)),var(--deep) url(/assets/foto/acilis.webp) center/cover;padding:120px 0}
+.cta-band{background:linear-gradient(rgba(12,37,65,.86),rgba(12,37,65,.86)),var(--deep) url(/assets/foto/acilis.webp?v=2) center/cover;padding:120px 0}
 .cta-band h2{color:#fff}.cta-band p{color:#e3ebf4}
 .cta-band .p-btn.line{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}.cta-band .p-btn.line:hover{background:#fff;color:var(--ink)}
 
@@ -267,7 +267,7 @@ h1,h2,h3,h4,h5,h6{text-transform:none;letter-spacing:-.015em;line-height:1.25;co
 /* Koyu tema: isteğe bağlı, varsayılan açık */
 [data-theme="dark"]{color-scheme:dark;--surface:#0f1a28;--mist:#142235;--card:#1a2b41;--tint:#182a41;--line:#2a3d56;--field:#48607e;--body:#b9c6d6;--navy:#a9cdf3;--navy-deep:#f2f6fb;--dot:#2b5c92;--wa:#4fd98a;
  --secondary-color:#f2f6fb;--secondary-light:#a9cdf3;--primary-dark:#ffb83f;--white:#1a2b41;--text-dark:#f2f6fb;--text-gray:#b9c6d6;--border-color:#2a3d56;--bg-light:#142235;--bg-cream:#142235;--shadow-md:none;--shadow-lg:none}
-[data-theme="dark"] :is(.logo,.footer-logo){content:url(/assets/logo/logo-dark.svg)}
+[data-theme="dark"] :is(.logo,.footer-logo){content:url(/assets/logo/logo-dark.svg?v=2)}
 [data-theme="dark"] .footer{border-top-color:#2b5c92}
 [data-theme="dark"] .whatsapp-float{color:#fff}
 

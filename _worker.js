@@ -4,7 +4,8 @@ const OLD_HOSTS = [`www.${CANONICAL}`, 'ankarakanalkiralikkepce.com', 'www.ankar
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (OLD_HOSTS.includes(url.hostname)) {
+    const duzHttp = url.hostname === CANONICAL && url.protocol === 'http:';
+    if (duzHttp || OLD_HOSTS.includes(url.hostname)) {
       url.hostname = CANONICAL;
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
